@@ -1,6 +1,10 @@
 # Product Demonstration
 ## Screen recording
 
-<video width="100%" controls>
-  <source src="video/demoVid.mp4" type="video/mp4">
-</video>
+<iframe
+src="https://drive.google.com/file/d/1oMxqo-2wnDBIokDCcyfcxrU5l1D9Kv7u/preview"
+width="100%"
+height="480"
+allow="autoplay"
+allowfullscreen>
+</iframe>
