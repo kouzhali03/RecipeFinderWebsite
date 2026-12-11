@@ -13,7 +13,7 @@ Our group also excelled in completion of individual tasks within a reasonable ti
 Another thing the group did well was charting the scope of the project. We were able to complete all of the features planned, leaving nothing unfinished. The amount of features implemented was also well above the minimum, resulting in a feature-rich final version of the project.
 
 ## What went wrong
-Grok, elaborate
+[a process problem, described as a system issue] Grok, elaborate
 The core issue we struggled with across the project’s iterations was time management, particularly with respect to smaller, unexpected changes toward iteration deadlines. While we had strong management of features and known bugs, our final inspections before submission often revealed bugs in the project or discrepancies between the project’s documentation and the project’s code (often due to last-minute merge requests). Due to how close the final inspection was to the deadline, it was difficult to fix the issues we discovered in time. We also underestimated how long it would take to fix seemingly simple problems.
 
 For example, during Iteration 1, we underestimated the time it would take to downgrade our project to the Gradle, AGP, and SDK versions specified in the rubric, leading us to submit our release within hours of the deadline. During Iteration 2, we discovered small bugs that we patched on the day of the deadline, and had to quickly adjust our architecture diagram because we did not realize that it was out of date before we performed the final inspection.
